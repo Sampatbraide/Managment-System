@@ -1,5 +1,4 @@
 # Managment-System
-# Assignment-management-system
 
 ## 1. Project Description
 
