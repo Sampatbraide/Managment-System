@@ -71,7 +71,7 @@ The application will open in a web browser
 
 The application is hosted on Streamlit Community Cloud
 
-Application link: https://assignment-management-system-i5ywzmwopaycsycanprjgx.streamlit.app/
+Application link: https://managment-system-wxn5wkpwcwwswjdvldw57e.streamlit.app
    
 ## 10. Limitations
 
